@@ -1,0 +1,3 @@
+[submodule "AI-MultiAgent-Inventory-Optimization"]
+	path = AI-MultiAgent-Inventory-Optimization
+	url = https://github.com/siddi7/AI-MultiAgent-Inventory-Optimization.git
